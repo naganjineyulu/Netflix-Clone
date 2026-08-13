@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Netflix Landing Page Clone
 
 A Netflix-inspired streaming service landing page
@@ -32,3 +33,8 @@ netflix-clone/
 ├── css/
 ├── js/
 └── README.md
+=======
+
+# Netflix-Clone-Page
+A responsive Netflix-inspired streaming platform UI built using HTML, CSS, and Vanilla JavaScript. This project recreates the Netflix landing page experience with a modern interface and interactive features such as authentication, movie browsing, trending content, search, watchlist, watch history, FAQ accordion, theme switching, and movie details.
+>>>>>>> 6e3b85a282ae14f436d577642917f959301e50b2
